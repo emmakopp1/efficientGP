@@ -18,7 +18,7 @@ sampling_config <- list(
   rho1 = rep(300, 6),
   Hurst2 = 0.5,
   warmup_init = 100,
-  sampling_init = 400,
+  sampling_init = 500,
   n_chains = 4,
   n_parallel_chains = 4,
   max_attempts = 3,

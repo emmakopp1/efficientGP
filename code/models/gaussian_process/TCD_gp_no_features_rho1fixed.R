@@ -17,8 +17,8 @@ n_folds <- 5
 sampling_config <- list(
   rho1 = rep(350,6),
   Hurst2 = 0.5,
-  warmup_init = 500,
-  sampling_init = 1000,
+  warmup_init = 100,
+  sampling_init = 500,
   adapt_delta_init = 0.8,
   n_chains = 4,
   n_parallel_chains = 4,
